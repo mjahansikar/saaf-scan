@@ -1,5 +1,9 @@
 # Saaf Scan
 
+## [▶ Open the app](https://mjahansikar.github.io/saaf-scan/)
+
+This page is the code. The app itself is at https://mjahansikar.github.io/saaf-scan/
+
 A document scanner that runs in the phone's browser. It finds the paper in a photo, straightens it, removes shadows and saves a clean PDF or JPG.
 
 - Scans stay on the device. The app uploads nothing and needs no server.
